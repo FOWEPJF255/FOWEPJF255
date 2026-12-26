@@ -2,12 +2,12 @@
 
 I build and harden **AI Infrastructure**, **Agent Systems**, and **Distributed Inference** tooling — focusing on execution reliability, permission and approval boundaries, async runtime correctness, evaluation guards, and reproducible offline verification.
 
-## Featured Projects (`v0.1.0` Released with CI)
+## Featured Projects (`v0.2.0` Released with CI)
 
 | Project | Focus | Release & Demo |
 |---|---|---|
 | **[agent-hub-stack](https://github.com/FOWEPJF255/agent-hub-stack)** | Local context preprocessing, offline compression & heuristic token-estimate report CLI, MCP wrapper, and optional remote model A/B benchmark with cross-platform CI (Ubuntu/Windows). | [v0.2.0](https://github.com/FOWEPJF255/agent-hub-stack/releases/tag/v0.2.0) · [Offline Checks CI](https://github.com/FOWEPJF255/agent-hub-stack/actions) |
-| **[RainRoute](https://github.com/FOWEPJF255/RainRoute)** | Constraint-driven itinerary planning agent with failure recovery. Local LangGraph planner stops before returning unverified venue facts; hosted sandbox demonstrates deterministic replanning. | [v0.1.0](https://github.com/FOWEPJF255/RainRoute/releases/tag/v0.1.0) · [Live Sandbox](https://fowepjf255.github.io/RainRoute/) |
+| **[RainRoute](https://github.com/FOWEPJF255/RainRoute)** | Constraint-driven itinerary planning agent with failure recovery, offline CI, and static Pages bundle drift verification. Local LangGraph planner stops before returning unverified venue facts. | [v0.2.0](https://github.com/FOWEPJF255/RainRoute/releases/tag/v0.2.0) · [Live Sandbox](https://fowepjf255.github.io/RainRoute/) |
 | **[NODE — License Graph Studio](https://github.com/FOWEPJF255/node-license-graph-studio)** | Interactive 3D asset license dependency graph, minimum-cost replacement optimizer, world-transform & multi-material preservation, request timeouts, bidirectional scene validation, and reproducible ZIP pack export. | [v0.2.0](https://github.com/FOWEPJF255/node-license-graph-studio/releases/tag/v0.2.0) · [Live Demo](https://fowepjf255.github.io/node-license-graph-studio/?lang=en) |
 
 ## Selected Upstream Contributions
